@@ -2,7 +2,7 @@
 
 Página de venda do lote 43, quadra 10, Cidade Nova, Barão de Cocais/MG.
 
-Site: https://fdbento94-code.github.io/venda_lote_barao/
+Site: https://lote-barao-cocais.netlify.app/
 
 ## Estrutura
 
