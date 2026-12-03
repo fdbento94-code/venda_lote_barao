@@ -229,16 +229,18 @@ summary { cursor: pointer; font-weight: 700; font-size: 18px; padding: 12px 0; m
 .site-footer .wrap { display: grid; gap: 8px; }
 
 /* ---------- 14. Barra fixa de contato ---------- */
+/* O botão fica à esquerda: o canto inferior direito (~200 px) é ocupado
+   pelo selo "Powered by Netlify" que a hospedagem gratuita injeta. */
 .bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  display: flex; align-items: center; gap: 14px;
   background: var(--card); border-top: 1px solid var(--line);
-  padding: 10px max(4vw, 12px) calc(10px + env(safe-area-inset-bottom));
+  padding: 10px 212px calc(10px + env(safe-area-inset-bottom)) max(4vw, 12px);
   box-shadow: 0 -6px 20px rgba(0, 0, 0, .08);
 }
 .bar__info { margin: 0; font-size: 15px; line-height: 1.25; }
 .bar__info b { font-family: var(--font-title); font-size: 18px; white-space: nowrap; }
-.bar .btn { min-height: 48px; font-size: 17px; padding: 0 18px; }
+.bar .btn { min-height: 48px; font-size: 17px; padding: 0 18px; flex: none; }
 
 /* ---------- 15. Responsivo ---------- */
 @media (max-width: 900px) {
@@ -252,7 +254,7 @@ summary { cursor: pointer; font-weight: 700; font-size: 18px; padding: 12px 0; m
   table { font-size: 15px; }
   .hero__photo { min-height: 46vh; }
   .cards--3 { grid-template-columns: minmax(0, 1fr); }
-  .bar__info span { display: none; }
+  .bar__info, .hide-sm { display: none; }
 
   /* Tabela de mineração vira lista de fichas no celular */
   .stack thead { display: none; }
