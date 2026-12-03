@@ -1,345 +1,311 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lote de esquina em Barão de Cocais</title>
-<meta name="description" content="Lote de esquina com 300,15 m² no bairro Cidade Nova, Barão de Cocais/MG. R$ 150 mil, negociável. Direto com o proprietário.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: direto e honesto, como uma placa de "vende-se" bem feita.
-   IDEA: a folha do agrimensor: o lote desenhado com as medidas da matrícula.
-   PICTURE: foto real da esquina + croqui cotado do lote.
-   COLOUR and TYPE: terra vermelha de minério, verde do mato, amarelo de ipê; Archivo + Source Sans 3.
-   LAYOUT: uma coluna no celular, botão de WhatsApp fixo no rodapé. */
-:root{color-scheme:light dark;
- --bg:light-dark(#fbfaf7,#14110f);--ink:light-dark(#1d1916,#f1ece6);--mute:light-dark(#5e554d,#b5aba1);
- --line:light-dark(#e4ddd4,#3a332d);--card:light-dark(#ffffff,#1e1a17);
- --terra:#9b3a20;--terra2:light-dark(#f6e7e1,#2a1a14);--verde:light-dark(#2f5d3a,#7fb38a);--ipe:#f2c14e;--wa:#1f8f4e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,6vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-bottom:10px}
-h3{font-size:19px;font-weight:700}
-p{margin:0 0 12px;max-width:68ch}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
-.lead{color:var(--mute);font-size:18px}
-.src{font-size:13px;color:var(--mute);margin-top:10px}
-.src a{color:var(--mute)}
-/* hero */
-.hero{background:var(--terra);color:#fff7f2;padding:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(88vh,760px)}
-.hero-text{padding:clamp(28px,5vw,64px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
-.tag{display:inline-block;align-self:flex-start;background:var(--ipe);color:#2a1d05;font-weight:700;padding:4px 12px;border-radius:999px;font-size:15px}
-.hero h1{color:#fff}
-.hero .sub{font-size:19px;color:#ffe6dc;max-width:40ch}
-.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.price b{font:800 clamp(34px,5vw,46px)/1 Archivo,sans-serif;white-space:nowrap}
-.price span{font-size:17px;color:#ffd9cc}
-.hero-photo{position:relative;min-height:420px}
-.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font:700 18px/1 "Source Sans 3",sans-serif;text-decoration:none;border:2px solid transparent}
-.btn:focus-visible{outline:3px solid var(--ipe);outline-offset:3px}
-.btn-wa{background:var(--wa);color:#fff}
-.btn-wa:hover{filter:brightness(1.08)}
-.btn-ghost{border-color:#ffd9cc;color:#fff}
-.btn svg{width:22px;height:22px;flex:none}
-.owner{font-size:15px;color:#ffd9cc}
-/* destaques */
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:-1px}
-.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.fact b{display:block;font:800 26px/1.1 Archivo,sans-serif;color:var(--terra)}
-:root[data-theme=dark] .fact b{color:#e08a6d}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .fact b{color:#e08a6d}}
-.fact span{color:var(--mute);font-size:15px}
-/* galeria */
-.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
-.gal figure{flex:0 0 min(78vw,360px);margin:0;scroll-snap-align:start}
-.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block;background:var(--line)}
-.gal figcaption{font-size:14px;color:var(--mute);margin-top:6px}
-.galnav{display:flex;gap:8px;justify-content:flex-end;margin:0 0 10px}
-.galnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
-.galnav button:focus-visible{outline:3px solid var(--ipe)}
-.head-row{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
-/* ficha */
-.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
-table{width:100%;border-collapse:collapse;font-size:16px}
-td,th{padding:11px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-weight:600;color:var(--mute);width:44%}
-.fill{display:inline-block;background:var(--ipe);color:#2a1d05;font-weight:700;border-radius:6px;padding:0 8px}
-.croqui{background:var(--terra2);border-radius:16px;padding:14px}
-.croqui svg{width:100%;height:auto;display:block}
-.croqui text{font-family:"Source Sans 3",sans-serif}
-/* mapa */
-.map{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
-.map img{width:100%;border-radius:14px;display:block}
-.dist{list-style:none;padding:0;margin:0 0 16px}
-.dist li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
-.dist b{white-space:nowrap}
-/* regiao */
-.alt{background:light-dark(#f3efe8,#1a1613)}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.stat b{display:block;font:800 28px/1.1 Archivo,sans-serif}
-.stat span{display:block;color:var(--mute);font-size:15px}
-.stat small{display:block;color:var(--mute);font-size:13px;margin-top:6px}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
-.scroll{overflow-x:auto}
-.mine td:first-child{font-weight:600}
-.pill{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 9px;white-space:nowrap}
-.p-ok{background:light-dark(#dcefe1,#203a27);color:var(--verde)}
-.p-prev{background:light-dark(#fdf0cf,#3a2f12);color:light-dark(#7a5a00,#f2c14e)}
-.p-an{background:light-dark(#ecebe8,#2c2824);color:var(--mute)}
-.note{border-left:4px solid var(--ipe);background:var(--card);padding:14px 16px;border-radius:0 12px 12px 0;margin-top:18px}
-/* faq */
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 0;min-height:44px;list-style-position:outside}
-summary:focus-visible{outline:3px solid var(--ipe)}
-details p{color:var(--ink)}
-/* final */
-.final{background:var(--verde);color:#fff}
-:root[data-theme=dark] .final{background:#1f3b27}
-.final h2{color:#fff}
-.final p{color:#e6f2e9}
-.final .btn-ghost{border-color:#cfe5d5}
-footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute)}
-footer .wrap{display:grid;gap:8px}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);padding:10px max(4vw,12px) calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
-.bar .info{font-size:15px;line-height:1.25}
-.bar .info b{font-family:Archivo,sans-serif;font-size:18px;white-space:nowrap}
-.bar .btn{min-height:48px;font-size:17px;padding:0 18px}
-@media(max-width:900px){
- .hero .wrap,.ficha,.map,.cols{grid-template-columns:minmax(0,1fr)}
- .hero-photo{min-height:56vh;order:-1}
- .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
- .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:600px){
- body{font-size:16px}
- .hero-photo{min-height:46vh}
- .stats{grid-template-columns:minmax(0,1fr)}
- .bar .info span{display:none}
- table{font-size:15px}
- .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:600;font-size:13px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lote de esquina em Barão de Cocais · R$ 150 mil</title>
+  <meta name="description" content="Lote de esquina com 300,15 m² no bairro Cidade Nova, Barão de Cocais/MG. R$ 150 mil, negociável. Direto com o proprietário.">
+  <link rel="canonical" href="https://fdbento94-code.github.io/venda_lote_barao/">
+  <meta name="theme-color" content="#9b3a20">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%239b3a20'/%3E%3Cpath d='M8 24V11l8-5 8 5v13z' fill='%23f2c14e'/%3E%3C/svg%3E">
+
+  <!-- Pré-visualização ao compartilhar no WhatsApp, Facebook etc. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://fdbento94-code.github.io/venda_lote_barao/">
+  <meta property="og:title" content="Lote de esquina com 300 m² em Barão de Cocais · R$ 150 mil">
+  <meta property="og:description" content="Cidade Nova, duas frentes de rua, asfalto, documentação regular. Direto com o proprietário.">
+  <meta property="og:image" content="https://fdbento94-code.github.io/venda_lote_barao/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Esquina do lote com a placa Rua 06 e Rua 04">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
 
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ TOPO ============ -->
 <header class="hero">
- <div class="wrap">
-  <div class="hero-text">
-   <span class="tag">Vende-se · direto com o proprietário</span>
-   <h1>Lote de esquina com 300 m² no Cidade Nova, em Barão de Cocais</h1>
-   <p class="sub">Duas frentes de rua, asfalto e meio-fio, perto do Polo UAB. Terreno sem construção, documentação regular.</p>
-   <div class="price"><b>R$ 150.000</b><span>negociável</span></div>
-   <div class="btns">
-    <a class="btn btn-wa wa" href="https://wa.me/5541998505251?text=oi%2C%20vi%20o%20an%C3%BAncio%20do%20lote" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Chamar no WhatsApp</a>
-    <a class="btn btn-ghost" href="tel:+5541998505251">Ligar: (41) 99850-5251</a>
-   </div>
-   <p class="owner">Filipe, proprietário. Sou de Barão de Cocais e hoje moro em Curitiba, por isso o número é do Paraná.</p>
+  <div class="wrap">
+    <div class="hero__text">
+      <span class="tag">Vende-se · direto com o proprietário</span>
+      <h1>Lote de esquina com 300 m² no Cidade Nova, em Barão de Cocais</h1>
+      <p class="hero__sub">Duas frentes de rua, asfalto e meio-fio, perto do Polo UAB. Terreno sem construção, documentação regular.</p>
+      <p class="price"><b>R$ 150.000</b><span>negociável</span></p>
+      <div class="btns">
+        <a class="btn btn--wa" href="https://wa.me/5541998505251?text=oi%2C%20vi%20o%20an%C3%BAncio%20do%20lote" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn--ghost" href="tel:+5541998505251">Ligar: (41) 99850-5251</a>
+      </div>
+      <p class="hero__owner">Filipe, proprietário. Sou de Barão de Cocais e hoje moro em Curitiba, por isso o número é do Paraná.</p>
+    </div>
+    <figure class="hero__photo">
+      <img src="img/hero.jpg" width="903" height="1200" fetchpriority="high"
+           alt="Vista da esquina do lote, com a placa Rua 06 e Rua 04, rua asfaltada e casas vizinhas">
+      <figcaption>Foto do lote, dezembro de 2026</figcaption>
+    </figure>
   </div>
-  <figure class="hero-photo" style="margin:0">
-   <img src="img/hero.jpg" alt="Vista da esquina do lote, com a placa Rua 06 e Rua 04, rua asfaltada e casas vizinhas" fetchpriority="high">
-   <figcaption>Foto do lote, dezembro de 2026</figcaption>
-  </figure>
- </div>
 </header>
 
-<section class="band" aria-label="Destaques">
- <div class="wrap facts">
-  <div class="fact"><b>300,15 m²</b><span>área conforme matrícula</span></div>
-  <div class="fact"><b>Esquina</b><span>frente de 12 m e lateral de 22,58 m para rua</span></div>
-  <div class="fact"><b>Asfalto</b><span>rua pavimentada, meio-fio e postes de luz</span></div>
-  <div class="fact"><b>Regular</b><span>matrícula no Registro de Imóveis local</span></div>
- </div>
-</section>
+<main id="conteudo">
 
-<section class="band" id="fotos" style="padding-top:0">
- <div class="wrap">
-  <div class="head-row">
-   <div><h2>Fotos do lote</h2><p class="lead">Fotos tiradas em dezembro de 2026, sem edição.</p></div>
-   <div class="galnav"><button type="button" id="prev" aria-label="Foto anterior">‹</button><button type="button" id="next" aria-label="Próxima foto">›</button></div>
+  <!-- ============ DESTAQUES ============ -->
+  <section class="band" aria-label="Destaques">
+    <div class="wrap cards cards--4">
+      <div class="card card--fact"><b>300,15 m²</b><span>área conforme matrícula</span></div>
+      <div class="card card--fact"><b>Esquina</b><span>frente de 12 m e lateral de 22,58 m para rua</span></div>
+      <div class="card card--fact"><b>Asfalto</b><span>rua pavimentada, meio-fio e postes de luz</span></div>
+      <div class="card card--fact"><b>Regular</b><span>matrícula no Registro de Imóveis local</span></div>
+    </div>
+  </section>
+
+  <!-- ============ FOTOS ============ -->
+  <section class="band band--tight-top" id="fotos" aria-labelledby="fotos-titulo">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2 id="fotos-titulo">Fotos do lote</h2>
+          <p class="lead">Fotos tiradas em dezembro de 2026, sem edição.</p>
+        </div>
+        <div class="gal-nav">
+          <button type="button" id="prev" aria-label="Foto anterior">‹</button>
+          <button type="button" id="next" aria-label="Próxima foto">›</button>
+        </div>
+      </div>
+      <div class="gal" id="gal" tabindex="0" aria-label="Galeria de fotos (use as setas para navegar)">
+        <figure><img src="img/hero.jpg" width="903" height="1200" alt="A esquina vista do cruzamento, com as duas ruas asfaltadas"><figcaption>A esquina vista do cruzamento, com as duas ruas asfaltadas</figcaption></figure>
+        <figure><img src="img/esquina.jpg" width="903" height="1200" alt="Esquina com a placa das ruas e a rede elétrica"><figcaption>Esquina com a placa das ruas e a rede elétrica</figcaption></figure>
+        <figure><img src="img/placa.jpg" width="903" height="1200" loading="lazy" alt="Placa da esquina: Rua 06 e Rua 04"><figcaption>Placa da esquina: Rua 06 e Rua 04</figcaption></figure>
+        <figure><img src="img/rua06.jpg" width="903" height="1200" loading="lazy" alt="Lado da placa Rua 06, com vista para a serra"><figcaption>Lado da placa Rua 06, com vista para a serra</figcaption></figure>
+        <figure><img src="img/lateral.jpg" width="903" height="1200" loading="lazy" alt="Lateral do lote, com meio-fio"><figcaption>Lateral do lote, com meio-fio</figcaption></figure>
+        <figure><img src="img/fundos.jpg" width="903" height="1200" loading="lazy" alt="Vegetação atual do terreno, junto ao muro do vizinho"><figcaption>Vegetação atual do terreno, junto ao muro do vizinho</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FICHA TÉCNICA ============ -->
+  <section class="band band--alt" id="ficha" aria-labelledby="ficha-titulo">
+    <div class="wrap grid-2">
+      <div>
+        <h2 id="ficha-titulo">Ficha técnica</h2>
+        <table class="spec">
+          <tbody>
+            <tr><th scope="row">Localização</th><td>Lote 43, quadra 10, loteamento Cidade Nova, Barão de Cocais/MG</td></tr>
+            <tr><th scope="row">Endereço na guia do IPTU</th><td>Rua João Eloi Torres de Brito, s/n</td></tr>
+            <tr><th scope="row">Área</th><td>300,15 m²</td></tr>
+            <tr><th scope="row">Frente</th><td>12,00 m (Rua 06 nas placas)</td></tr>
+            <tr><th scope="row">Lateral de esquina</th><td>22,58 m (Rua 04 nas placas)</td></tr>
+            <tr><th scope="row">Outra lateral</th><td>24,00 m (divisa com o lote 44)</td></tr>
+            <tr><th scope="row">Fundos</th><td>12,73 m (divisa com o lote 42)</td></tr>
+            <tr><th scope="row">Construção</th><td>Nenhuma</td></tr>
+            <tr><th scope="row">Documentação</th><td>Regular</td></tr>
+            <tr><th scope="row">IPTU 2026</th><td>R$ 577,67 por ano</td></tr>
+            <tr><th scope="row">Preço</th><td><b>R$ 150.000, negociável</b></td></tr>
+            <tr><th scope="row">Condições de pagamento</th><td>A combinar direto com o proprietário</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="croqui">
+        <svg viewBox="0 0 420 520" role="img" aria-label="Croqui do lote: frente de 12 m para a Rua 06, lateral de 22,58 m para a Rua 04, outra lateral de 24 m e fundos de 12,73 m; área de 300,15 m²">
+          <rect class="rua" x="0" y="440" width="420" height="80"/>
+          <rect class="rua" x="0" y="0" width="92" height="440"/>
+          <polygon class="lote" points="110,425 382,425 392,55 110,70"/>
+
+          <text class="rotulo" x="250" y="490" text-anchor="middle">Rua 06 (frente)</text>
+          <text class="rotulo" x="46" y="220" text-anchor="middle" transform="rotate(-90 46 220)">Rua 04 (esquina)</text>
+
+          <text class="area" x="250" y="250" text-anchor="middle">300,15 m²</text>
+          <text class="sub" x="250" y="278" text-anchor="middle">Lote 43 · Quadra 10</text>
+
+          <text class="medida" x="246" y="415" text-anchor="middle">12,00 m</text>
+          <text class="medida" x="250" y="48" text-anchor="middle">12,73 m</text>
+          <text class="medida" x="130" y="250" text-anchor="middle" transform="rotate(-90 130 250)">22,58 m</text>
+          <text class="medida" x="368" y="240" text-anchor="middle" transform="rotate(-90 368 240)">24,00 m</text>
+
+          <text class="vizinho" x="406" y="240" text-anchor="middle" transform="rotate(-90 406 240)">Lote 44</text>
+          <text class="vizinho" x="250" y="22" text-anchor="middle">Lote 42</text>
+        </svg>
+        <figcaption class="src">Desenho ilustrativo, fora de escala, com as medidas descritas na matrícula. A posição exata das divisas deve ser conferida no local.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ LOCALIZAÇÃO ============ -->
+  <section class="band" id="localizacao" aria-labelledby="local-titulo">
+    <div class="wrap grid-2 grid-2--wide-left">
+      <figure>
+        <img class="map-img" src="img/mapa.jpg" width="738" height="643" loading="lazy"
+             alt="Imagem de satélite do bairro Cidade Nova com o lote circulado em vermelho na Avenida 1, uma quadra a leste do Polo UAB">
+        <figcaption class="src">Imagem de satélite: Google Maps. Lote circulado em vermelho.</figcaption>
+      </figure>
+      <div>
+        <h2 id="local-titulo">Localização</h2>
+        <p>O lote fica numa esquina da Avenida 1, no Cidade Nova (Rua 04 com Rua 06 nas placas do loteamento). O Polo da Universidade Aberta do Brasil (UAB) de Barão de Cocais fica a uma quadra, na mesma avenida.</p>
+        <p><a class="btn btn--terra" href="https://maps.app.goo.gl/tFhMJkBwLgX4kCrC8?g_st=ic" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+
+        <h3 class="mt">Distâncias de carro</h3>
+        <ul class="dist">
+          <li><span>João Monlevade</span><b>51 a 57 km · ~1h</b></li>
+          <li><span>Itabira</span><b>58 a 63 km · ~1h</b></li>
+          <li><span>Belo Horizonte</span><b>90 a 98 km · 1h20 a 1h35</b></li>
+          <li><span>Vitória (ES)</span><b>~453 km · ~6h45</b></li>
+        </ul>
+        <p class="src">Acesso pela MG-436 até a BR-381 (parecer FEAM, ago/2025). Distâncias de calculadoras de rota (rotamapas, distanciacidade, rome2rio), consultadas em 01/12/2026. A duplicação da BR-381 nesse trecho é prevista em contrato até 2030–2031 e ainda não está pronta.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ A CIDADE ============ -->
+  <section class="band band--alt" id="regiao" aria-labelledby="regiao-titulo">
+    <div class="wrap">
+      <h2 id="regiao-titulo">A cidade em números</h2>
+      <p class="lead">Barão de Cocais tem cerca de 32 mil habitantes e uma economia puxada pela mineração. A renda por habitante fica acima da média de Minas; o emprego formal ficou estável em 2026.</p>
+
+      <div class="cards cards--3">
+        <div class="card card--stat"><b>32.264</b><span>habitantes (estimativa 2025)</span><small>30.778 no Censo 2022. Fonte: IBGE</small></div>
+        <div class="card card--stat"><b>R$ 1,55 bi</b><span>PIB municipal (2023)</span><small>Fonte: IBGE, PIB dos Municípios</small></div>
+        <div class="card card--stat"><b>R$ 50,3 mil</b><span>PIB por habitante (2023)</span><small>Média de Minas: cerca de R$ 47,3 mil. Fonte: IBGE, via Caravela</small></div>
+        <div class="card card--stat"><b>65%</b><span>da economia vem da indústria</span><small>Serviços 26%, administração pública 8% (2023). Fonte: IBGE, via Caravela</small></div>
+        <div class="card card--stat"><b>~7.500</b><span>empregos com carteira</span><small>Remuneração média ~R$ 3.200 (Minas: ~R$ 3.300). Fonte: RAIS, via Caravela</small></div>
+        <div class="card card--stat"><b>+462 / +34</b><span>saldo de empregos em 2025 / jan–set 2026</span><small>Fonte: Novo Caged, via Caravela, consulta em 01/12/2026</small></div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <h3>Atividades, comércio e serviços</h3>
+          <p>Os maiores empregadores com carteira são a administração pública (1.061 vagas), a extração de minério de ferro (921) e os serviços prestados a empresas (570). As exportações da cidade somaram US$ 134,5 milhões em 2025, quase só minério de ferro.</p>
+          <p class="src">Fonte: RAIS e Comex Stat, via Caravela, consulta em 01/12/2026.</p>
+        </div>
+        <div>
+          <h3>Demanda por moradia</h3>
+          <p>A cidade registra contratos do Minha Casa Minha Vida nas faixas 1 (48), 2 (109) e 3 (67). O crédito imobiliário local caiu 3,1% no primeiro trimestre de 2026, sinal de um mercado mais lento.</p>
+          <p class="src">Fontes: Ministério das Cidades e Banco Central (ESTBAN), via Caravela, consulta em 01/12/2026.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MINERAÇÃO ============ -->
+  <section class="band" id="mineracao" aria-labelledby="mineracao-titulo">
+    <div class="wrap">
+      <h2 id="mineracao-titulo">Mineração na região: o que está em obra e o que é previsão</h2>
+      <p class="lead">Há obras e licenças recentes perto da cidade. Parte do que se diz sobre elas são estimativas das próprias empresas, e assim aparecem abaixo.</p>
+      <div class="table-scroll">
+        <table class="mine stack">
+          <thead>
+            <tr><th scope="col">Projeto</th><th scope="col">Situação</th><th scope="col">Empregos</th><th scope="col">Fonte e data</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Projeto">Programa Tamanduá (Vale), complexo Brucutu, Barão de Cocais e São Gonçalo do Rio Abaixo</td>
+              <td data-label="Situação"><span class="pill pill--ok">Em obras</span> desde out/2024; 1ª fase prevista para 2028</td>
+              <td data-label="Empregos">Cerca de 2.000 na região, segundo a Vale</td>
+              <td data-label="Fonte e data"><a href="https://vale.com/w/conheca-o-programa-tamandua-empreendimento-da-vale-que-ira-contribuir-com-a-continuidade-operacional-do-complexo-brucutu-agua-limpa" target="_blank" rel="noopener">Vale</a>; Folha Popular, 27/03/2025</td>
+            </tr>
+            <tr>
+              <td data-label="Projeto">Mina Dois Irmãos (AVG Mineração)</td>
+              <td data-label="Situação"><span class="pill pill--ok">Licenciada</span> licença de operação em jan/2025; sem barragem</td>
+              <td data-label="Empregos">Vagas anunciadas em nov/2026</td>
+              <td data-label="Fonte e data"><a href="https://avg.com.br/novo-empreendimento-minerario/" target="_blank" rel="noopener">AVG</a>; Itabira Online, 30/11/2026</td>
+            </tr>
+            <tr>
+              <td data-label="Projeto">Usina de rejeitos da Vale em Gongo Soco</td>
+              <td data-label="Situação"><span class="pill pill--prev">Previsão</span> anunciada em abr/2026; operação estimada para 2027</td>
+              <td data-label="Empregos">Não informado</td>
+              <td data-label="Fonte e data"><a href="https://diariodocomercio.com.br/economia/vale-usina-barao-de-cocais/" target="_blank" rel="noopener">Diário do Comércio</a>, 10/04/2026</td>
+            </tr>
+            <tr>
+              <td data-label="Projeto">Mina dos Búfalos (GSM Mineração), zona rural</td>
+              <td data-label="Situação"><span class="pill pill--an">Em análise</span> licenciamento na FEAM</td>
+              <td data-label="Empregos">Não informado</td>
+              <td data-label="Fonte e data">Parecer FEAM, ago/2025</td>
+            </tr>
+            <tr>
+              <td data-label="Projeto">Nova planta da Vale, região de Mariana</td>
+              <td data-label="Situação"><span class="pill pill--ok">Licenciada</span> licença em set/2026; vagas ainda não abertas</td>
+              <td data-label="Empregos">3.603 previstas nas obras, com prioridade para cidades da região, incluindo Barão</td>
+              <td data-label="Fonte e data"><a href="https://correiodeminas.com.br/2026/11/06/vale-recebe-autorizacao-para-construir-planta-capaz-de-processar-218-milhoes-de-toneladas-de-minerio-por-ano-em-minas-gerais-e-preve-3-603-contratacoes-durante-as-obras/" target="_blank" rel="noopener">Correio de Minas</a>, 06/11/2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PERGUNTAS FREQUENTES ============ -->
+  <section class="band band--alt" id="faq" aria-labelledby="faq-titulo">
+    <div class="wrap">
+      <h2 id="faq-titulo">Perguntas frequentes</h2>
+      <details>
+        <summary>A documentação está em ordem?</summary>
+        <p>Sim. O lote tem matrícula própria no Cartório de Registro de Imóveis de Barão de Cocais e a documentação está regular. Antes de fechar, você pode pedir no cartório a certidão de inteiro teor da matrícula, que mostra o dono atual e se há algum ônus.</p>
+      </details>
+      <details>
+        <summary>Dá para financiar a compra?</summary>
+        <p>Os bancos têm linhas para compra de lote em loteamento regularizado e para compra de terreno com construção, como as da Caixa e do Minha Casa Minha Vida. A aprovação depende da análise de crédito de cada comprador. As condições de pagamento aceitas são combinadas direto comigo.</p>
+      </details>
+      <details>
+        <summary>Como funciona a escritura e quem paga o quê?</summary>
+        <p>A venda é feita por escritura pública em cartório de notas e depois registrada no Cartório de Registro de Imóveis. Normalmente o comprador paga o ITBI à Prefeitura e as taxas de escritura e registro, mas isso também pode entrar na negociação.</p>
+      </details>
+      <details>
+        <summary>Quanto é o IPTU?</summary>
+        <p>O IPTU de 2026 foi de R$ 577,67 no ano, incluindo as taxas de serviços urbanos e de iluminação pública.</p>
+      </details>
+      <details>
+        <summary>O que posso construir no lote?</summary>
+        <p>O lote está em área urbana, em loteamento residencial com casas ao redor. O que é permitido (casa, comércio, número de pavimentos, recuos) é definido pela lei de uso e ocupação do solo de Barão de Cocais. Para um projeto específico, a consulta deve ser feita na Prefeitura.</p>
+      </details>
+      <details>
+        <summary>O lote tem água, luz e esgoto?</summary>
+        <p>Sim. A rua tem rede de água da Copasa, energia elétrica, coleta de lixo e rede de esgoto. Segundo o SNIS, o esgoto de Barão de Cocais ainda não passa por tratamento.</p>
+      </details>
+      <details>
+        <summary>Posso visitar?</summary>
+        <p>Sim. Chame no WhatsApp para combinar o dia. O lote é aberto e fica na esquina, então dá para ver as duas frentes da rua.</p>
+      </details>
+      <details>
+        <summary>Por que o telefone é do Paraná?</summary>
+        <p>Sou de Barão de Cocais e moro em Curitiba há alguns anos. O atendimento é feito por mim, pelo WhatsApp ou telefone.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="band final" id="contato" aria-labelledby="contato-titulo">
+    <div class="wrap">
+      <h2 id="contato-titulo">Quer conhecer o lote?</h2>
+      <p>Mande uma mensagem e eu respondo com mais fotos, a localização exata e os documentos.</p>
+      <div class="btns">
+        <a class="btn btn--wa" href="https://wa.me/5541998505251?text=oi%2C%20vi%20o%20an%C3%BAncio%20do%20lote" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn--ghost" href="tel:+5541998505251">(41) 99850-5251</a>
+      </div>
+      <p>Filipe, proprietário · WhatsApp e telefone (41) 99850-5251</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>Vende-se. Tratar direto com o proprietário:</b> Filipe, (41) 99850-5251.</p>
+    <p>Informações conferidas em 03/12/2026. Preço e condições podem ser alterados por este mesmo canal. Dados da cidade e da região vêm das fontes citadas em cada seção e podem ser atualizados por esses órgãos. As estimativas de empresas são previsões e podem mudar.</p>
   </div>
-  <div class="gal" id="gal" tabindex="0" aria-label="Galeria de fotos"></div>
- </div>
-</section>
-
-<section class="band alt" id="ficha">
- <div class="wrap ficha">
-  <div>
-   <h2>Ficha técnica</h2>
-   <table>
-    <tr><th>Localização</th><td>Lote 43, quadra 10, loteamento Cidade Nova, Barão de Cocais/MG</td></tr>
-    <tr><th>Endereço na guia do IPTU</th><td>Rua João Eloi Torres de Brito, s/n</td></tr>
-    <tr><th>Área</th><td>300,15 m²</td></tr>
-    <tr><th>Frente</th><td>12,00 m (Rua 06 nas placas)</td></tr>
-    <tr><th>Lateral de esquina</th><td>22,58 m (Rua 04 nas placas)</td></tr>
-    <tr><th>Outra lateral</th><td>24,00 m (divisa com o lote 44)</td></tr>
-    <tr><th>Fundos</th><td>12,73 m (divisa com o lote 42)</td></tr>
-    <tr><th>Construção</th><td>Nenhuma</td></tr>
-    <tr><th>Documentação</th><td>Regular</td></tr>
-    <tr><th>IPTU 2026</th><td>R$ 577,67 por ano</td></tr>
-    <tr><th>Preço</th><td><b>R$ 150.000, negociável</b></td></tr>
-    <tr><th>Condições de pagamento</th><td><span class="fill">A preencher pelo proprietário</span></td></tr>
-   </table>
-  </div>
-  <figure class="croqui" style="margin:0">
-   <svg viewBox="0 0 420 520" role="img" aria-label="Croqui do lote com as medidas da matrícula">
-    <rect x="0" y="0" width="420" height="520" fill="none"/>
-    <rect x="0" y="440" width="420" height="80" fill="#7d7a76" opacity=".35"/>
-    <rect x="0" y="0" width="92" height="440" fill="#7d7a76" opacity=".35"/>
-    <text x="250" y="490" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">Rua 06 (frente)</text>
-    <text x="46" y="220" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor" transform="rotate(-90 46 220)">Rua 04 (esquina)</text>
-    <polygon points="110,425 382,425 392,55 110,70" fill="#2f5d3a" fill-opacity=".22" stroke="#9b3a20" stroke-width="3"/>
-    <text x="250" y="250" text-anchor="middle" font-size="26" font-weight="800" fill="currentColor" font-family="Archivo,sans-serif">300,15 m²</text>
-    <text x="250" y="278" text-anchor="middle" font-size="15" fill="currentColor" opacity=".75">Lote 43 · Quadra 10</text>
-    <text x="246" y="415" text-anchor="middle" font-size="16" font-weight="700" fill="#9b3a20">12,00 m</text>
-    <text x="250" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#9b3a20">12,73 m</text>
-    <text x="130" y="250" font-size="16" font-weight="700" fill="#9b3a20" transform="rotate(-90 130 250)" text-anchor="middle">22,58 m</text>
-    <text x="368" y="240" font-size="16" font-weight="700" fill="#9b3a20" transform="rotate(-90 368 240)" text-anchor="middle">24,00 m</text>
-    <text x="406" y="240" font-size="13" fill="currentColor" opacity=".7" transform="rotate(-90 406 240)" text-anchor="middle">Lote 44</text>
-    <text x="250" y="22" text-anchor="middle" font-size="13" fill="currentColor" opacity=".7">Lote 42</text>
-   </svg>
-   <figcaption class="src">Desenho ilustrativo, fora de escala, com as medidas descritas na matrícula. A posição exata das divisas deve ser conferida no local.</figcaption>
-  </figure>
- </div>
-</section>
-
-<section class="band" id="localizacao">
- <div class="wrap map">
-  <figure style="margin:0">
-   <img src="img/mapa.jpg" alt="Imagem de satélite do bairro Cidade Nova com o lote circulado em vermelho na Avenida 1, uma quadra a leste do Polo UAB" loading="lazy">
-   <figcaption class="src">Imagem de satélite: Google Maps. Lote circulado em vermelho.</figcaption>
-  </figure>
-  <div>
-   <h2>Localização</h2>
-   <p>O lote fica numa esquina da Avenida 1, no Cidade Nova (Rua 04 com Rua 06 nas placas do loteamento). O Polo da Universidade Aberta do Brasil (UAB) de Barão de Cocais fica a uma quadra, na mesma avenida.</p>
-   <p><a class="btn btn-wa" style="background:var(--terra)" href="https://maps.app.goo.gl/tFhMJkBwLgX4kCrC8?g_st=ic" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
-   <h3 style="margin:18px 0 6px">Distâncias de carro</h3>
-   <ul class="dist">
-    <li><span>João Monlevade</span><b>51 a 57 km · ~1h</b></li>
-    <li><span>Itabira</span><b>58 a 63 km · ~1h</b></li>
-    <li><span>Belo Horizonte</span><b>90 a 98 km · 1h20 a 1h35</b></li>
-    <li><span>Vitória (ES)</span><b>~453 km · ~6h45</b></li>
-   </ul>
-   <p class="src">Acesso pela MG-436 até a BR-381 (parecer FEAM, ago/2025). Distâncias de calculadoras de rota (rotamapas, distanciacidade, rome2rio), consultadas em 01/12/2026. A duplicação da BR-381 nesse trecho é prevista em contrato até 2030–2031 e ainda não está pronta.</p>
-  </div>
- </div>
-</section>
-
-<section class="band alt" id="regiao">
- <div class="wrap">
-  <h2>A cidade em números</h2>
-  <p class="lead">Barão de Cocais tem cerca de 32 mil habitantes e uma economia puxada pela mineração. A renda por habitante fica acima da média de Minas; o emprego formal ficou estável em 2026.</p>
-  <div class="stats">
-   <div class="stat"><b>32.264</b><span>habitantes (estimativa 2025)</span><small>30.778 no Censo 2022. Fonte: IBGE</small></div>
-   <div class="stat"><b>R$ 1,55 bi</b><span>PIB municipal (2023)</span><small>Fonte: IBGE, PIB dos Municípios</small></div>
-   <div class="stat"><b>R$ 50,3 mil</b><span>PIB por habitante (2023)</span><small>Média de Minas: cerca de R$ 47,3 mil. Fonte: IBGE, via Caravela</small></div>
-   <div class="stat"><b>65%</b><span>da economia vem da indústria</span><small>Serviços 26%, administração pública 8% (2023). Fonte: IBGE, via Caravela</small></div>
-   <div class="stat"><b>~7.500</b><span>empregos com carteira</span><small>Remuneração média ~R$ 3.200 (Minas: ~R$ 3.300). Fonte: RAIS, via Caravela</small></div>
-   <div class="stat"><b>+462 / +34</b><span>saldo de empregos em 2025 / jan–set 2026</span><small>Fonte: Novo Caged, via Caravela, consulta em 01/12/2026</small></div>
-  </div>
-  <div class="cols">
-   <div>
-    <h3 style="margin-bottom:8px">Atividades, comércio e serviços</h3>
-    <p>Os maiores empregadores com carteira são a administração pública (1.061 vagas), a extração de minério de ferro (921) e os serviços prestados a empresas (570). As exportações da cidade somaram US$ 134,5 milhões em 2025, quase só minério de ferro.</p>
-    <p class="src">Fonte: RAIS e Comex Stat, via Caravela, consulta em 01/12/2026.</p>
-   </div>
-   <div>
-    <h3 style="margin-bottom:8px">Demanda por moradia</h3>
-    <p>A cidade registra contratos do Minha Casa Minha Vida nas faixas 1 (48), 2 (109) e 3 (67). O crédito imobiliário local caiu 3,1% no primeiro trimestre de 2026, sinal de um mercado mais lento.</p>
-    <p class="src">Fontes: Ministério das Cidades e Banco Central (ESTBAN), via Caravela, consulta em 01/12/2026.</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="mineracao">
- <div class="wrap">
-  <h2>Mineração na região: o que está em obra e o que é previsão</h2>
-  <p class="lead">Há obras e licenças recentes perto da cidade. Parte do que se diz sobre elas são estimativas das próprias empresas, e assim aparecem abaixo.</p>
-  <div class="scroll">
-  <table class="mine stack">
-   <thead><tr><th>Projeto</th><th>Situação</th><th>Empregos</th><th>Fonte e data</th></tr></thead>
-   <tbody>
-    <tr><td>Programa Tamanduá (Vale), complexo Brucutu, Barão de Cocais e São Gonçalo do Rio Abaixo</td><td><span class="pill p-ok">Em obras</span> desde out/2024; 1ª fase prevista para 2028</td><td>Cerca de 2.000 na região, segundo a Vale</td><td><a href="https://vale.com/w/conheca-o-programa-tamandua-empreendimento-da-vale-que-ira-contribuir-com-a-continuidade-operacional-do-complexo-brucutu-agua-limpa" target="_blank" rel="noopener">Vale</a>; Folha Popular, 27/03/2025</td></tr>
-    <tr><td>Mina Dois Irmãos (AVG Mineração)</td><td><span class="pill p-ok">Licenciada</span> licença de operação em jan/2025; sem barragem</td><td>Vagas anunciadas em nov/2026</td><td><a href="https://avg.com.br/novo-empreendimento-minerario/" target="_blank" rel="noopener">AVG</a>; Itabira Online, 30/11/2026</td></tr>
-    <tr><td>Usina de rejeitos da Vale em Gongo Soco</td><td><span class="pill p-prev">Previsão</span> anunciada em abr/2026; operação estimada para 2027</td><td>Não informado</td><td><a href="https://diariodocomercio.com.br/economia/vale-usina-barao-de-cocais/" target="_blank" rel="noopener">Diário do Comércio</a>, 10/04/2026</td></tr>
-    <tr><td>Mina dos Búfalos (GSM Mineração), zona rural</td><td><span class="pill p-an">Em análise</span> licenciamento na FEAM</td><td>Não informado</td><td>Parecer FEAM, ago/2025</td></tr>
-    <tr><td>Nova planta da Vale, região de Mariana</td><td><span class="pill p-ok">Licenciada</span> licença em set/2026; vagas ainda não abertas</td><td>3.603 previstas nas obras, com prioridade para cidades da região, incluindo Barão</td><td><a href="https://correiodeminas.com.br/2026/11/06/vale-recebe-autorizacao-para-construir-planta-capaz-de-processar-218-milhoes-de-toneladas-de-minerio-por-ano-em-minas-gerais-e-preve-3-603-contratacoes-durante-as-obras/" target="_blank" rel="noopener">Correio de Minas</a>, 06/11/2026</td></tr>
-   </tbody>
-  </table>
-  </div>
- </div>
-</section>
-
-<section class="band alt" id="faq">
- <div class="wrap">
-  <h2>Perguntas frequentes</h2>
-  <details><summary>A documentação está em ordem?</summary><p>Sim. O lote tem matrícula própria no Cartório de Registro de Imóveis de Barão de Cocais e a documentação está regular. Antes de fechar, você pode pedir no cartório a certidão de inteiro teor da matrícula, que mostra o dono atual e se há algum ônus.</p></details>
-  <details><summary>Dá para financiar a compra?</summary><p>Os bancos têm linhas para compra de lote em loteamento regularizado e para compra de terreno com construção, como as da Caixa e do Minha Casa Minha Vida. A aprovação depende da análise de crédito de cada comprador. As condições de pagamento aceitas são combinadas direto comigo.</p></details>
-  <details><summary>Como funciona a escritura e quem paga o quê?</summary><p>A venda é feita por escritura pública em cartório de notas e depois registrada no Cartório de Registro de Imóveis. Normalmente o comprador paga o ITBI à Prefeitura e as taxas de escritura e registro, mas isso também pode entrar na negociação.</p></details>
-  <details><summary>Quanto é o IPTU?</summary><p>O IPTU de 2026 foi de R$ 577,67 no ano, incluindo as taxas de serviços urbanos e de iluminação pública.</p></details>
-  <details><summary>O que posso construir no lote?</summary><p>O lote está em área urbana, em loteamento residencial com casas ao redor. O que é permitido (casa, comércio, número de pavimentos, recuos) é definido pela lei de uso e ocupação do solo de Barão de Cocais. Para um projeto específico, a consulta deve ser feita na Prefeitura.</p></details>
-  <details><summary>O lote tem água, luz e esgoto?</summary><p>Sim. A rua tem rede de água da Copasa, energia elétrica, coleta de lixo e rede de esgoto. Segundo o SNIS, o esgoto de Barão de Cocais ainda não passa por tratamento.</p></details>
-  <details><summary>Posso visitar?</summary><p>Sim. Chame no WhatsApp para combinar o dia. O lote é aberto e fica na esquina, então dá para ver as duas frentes da rua.</p></details>
-  <details><summary>Por que o telefone é do Paraná?</summary><p>Sou de Barão de Cocais e moro em Curitiba há alguns anos. O atendimento é feito por mim, pelo WhatsApp ou telefone.</p></details>
- </div>
-</section>
-
-<section class="band final" id="contato">
- <div class="wrap">
-  <h2>Quer conhecer o lote?</h2>
-  <p>Mande uma mensagem e eu respondo com mais fotos, a localização exata e os documentos.</p>
-  <div class="btns" style="margin-top:16px">
-   <a class="btn btn-wa wa" href="https://wa.me/5541998505251?text=oi%2C%20vi%20o%20an%C3%BAncio%20do%20lote" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-   <a class="btn btn-ghost" href="tel:+5541998505251">(41) 99850-5251</a>
-  </div>
-  <p style="margin-top:14px">Filipe, proprietário · WhatsApp e telefone (41) 99850-5251</p>
- </div>
-</section>
-
-<footer>
- <div class="wrap">
-  <p><b>Vende-se. Tratar direto com o proprietário:</b> Filipe, (41) 99850-5251.</p>
-  <p>Informações conferidas em 03/12/2026. Preço e condições podem ser alterados por este mesmo canal. Dados da cidade e da região vêm das fontes citadas em cada seção e podem ser atualizados por esses órgãos. As estimativas de empresas são previsões e podem mudar.</p>
- </div>
 </footer>
 
-<div class="bar" role="region" aria-label="Contato rápido">
- <div class="info"><b>R$ 150.000</b> <span>· negociável · lote de esquina 300 m²</span></div>
- <a class="btn btn-wa wa" href="https://wa.me/5541998505251?text=oi%2C%20vi%20o%20an%C3%BAncio%20do%20lote" target="_blank" rel="noopener">WhatsApp</a>
-</div>
+<aside class="bar" aria-label="Contato rápido">
+  <p class="bar__info"><b>R$ 150.000</b> <span>· negociável · lote de esquina 300 m²</span></p>
+  <a class="btn btn--wa" href="https://wa.me/5541998505251?text=oi%2C%20vi%20o%20an%C3%BAncio%20do%20lote" target="_blank" rel="noopener">WhatsApp</a>
+</aside>
 
-<script>
-{
- const fotos=[
-  ['hero.jpg','A esquina vista do cruzamento, com as duas ruas asfaltadas'],
-  ['esquina.jpg','Esquina com a placa das ruas e a rede elétrica'],
-  ['placa.jpg','Placa da esquina: Rua 06 e Rua 04'],
-  ['rua06.jpg','Lado da placa Rua 06, com vista para a serra'],
-  ['lateral.jpg','Lateral do lote, com meio-fio'],
-  ['fundos.jpg','Vegetação atual do terreno, junto ao muro do vizinho']
- ];
- const gal=document.getElementById('gal');
- gal.innerHTML=fotos.map(([f,c],i)=>`<figure><img src="img/${f}" alt="${c}" loading="${i<2?'eager':'lazy'}"><figcaption>${c}</figcaption></figure>`).join('');
- const step=d=>{const w=gal.querySelector('figure');if(!w)return;gal.scrollBy({left:d*(w.getBoundingClientRect().width+12),behavior:'smooth'});};
- document.getElementById('prev').addEventListener('click',()=>step(-1));
- document.getElementById('next').addEventListener('click',()=>step(1));
- gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
-}
-</script>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </body>
 </html>

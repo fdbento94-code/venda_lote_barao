@@ -1,0 +1,270 @@
+/* =========================================================================
+   Lote 43 · Cidade Nova · Barão de Cocais
+   Tom: direto e honesto, como uma placa de "vende-se" bem feita.
+   Cores: terra vermelha de minério, verde do mato, amarelo de ipê.
+   Fontes: Archivo (títulos) + Source Sans 3 (texto).
+   Layout: uma coluna no celular, barra de WhatsApp fixa no rodapé.
+   ========================================================================= */
+
+/* ---------- 1. Variáveis ---------- */
+:root {
+  color-scheme: light dark;
+
+  --bg:     light-dark(#fbfaf7, #14110f);
+  --bg-alt: light-dark(#f3efe8, #1a1613);
+  --ink:    light-dark(#1d1916, #f1ece6);
+  --mute:   light-dark(#5e554d, #b5aba1);
+  --line:   light-dark(#e4ddd4, #3a332d);
+  --card:   light-dark(#ffffff, #1e1a17);
+
+  --terra:       #9b3a20;                         /* fundos de cor */
+  --terra-ink:   light-dark(#9b3a20, #e08a6d);    /* texto/linha sobre o fundo da página */
+  --terra-soft:  light-dark(#f6e7e1, #2a1a14);
+  --verde:       light-dark(#2f5d3a, #7fb38a);
+  --verde-fundo: light-dark(#2f5d3a, #1f3b27);
+  --ipe:         #f2c14e;
+  --wa:          #1f8f4e;
+
+  --font-title: Archivo, system-ui, sans-serif;
+  --font-body:  "Source Sans 3", system-ui, sans-serif;
+  --radius: 14px;
+  --gap: 12px;
+  --pad-x: max(5vw, 16px);
+}
+
+/* ---------- 2. Base ---------- */
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.55 var(--font-body);
+  overflow-x: clip;
+  padding-bottom: 84px; /* espaço para a barra fixa */
+}
+
+h1, h2, h3 {
+  font-family: var(--font-title);
+  line-height: 1.08;
+  text-wrap: balance;
+  margin: 0;
+}
+h1 { font-size: clamp(34px, 6vw, 54px); font-weight: 800; }
+h2 { font-size: clamp(26px, 3.6vw, 38px); font-weight: 800; margin-bottom: 10px; }
+h3 { font-size: 19px; font-weight: 700; margin: 0 0 8px; }
+
+p { margin: 0 0 12px; max-width: 68ch; }
+a { color: inherit; }
+figure { margin: 0; }
+img { max-width: 100%; height: auto; }
+
+:focus-visible { outline: 3px solid var(--ipe); outline-offset: 3px; }
+
+.skip {
+  position: absolute; left: 8px; top: -60px; z-index: 10;
+  background: var(--ipe); color: #2a1d05; font-weight: 700;
+  padding: 8px 14px; border-radius: 8px;
+}
+.skip:focus { top: 8px; }
+
+/* ---------- 3. Layout ---------- */
+.wrap { max-width: 1180px; margin: 0 auto; }
+.band { padding: clamp(36px, 5vw, 72px) var(--pad-x); }
+.band--tight-top { padding-top: 0; }
+.band--alt { background: var(--bg-alt); }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+.grid-2--wide-left { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+
+.head-row { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }
+
+/* ---------- 4. Texto auxiliar ---------- */
+.lead { color: var(--mute); font-size: 18px; }
+.src  { font-size: 13px; color: var(--mute); margin-top: 10px; }
+.src a { color: var(--mute); }
+.mt   { margin-top: 18px; }
+
+/* ---------- 5. Botões ---------- */
+.btns { display: flex; gap: var(--gap); flex-wrap: wrap; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 52px; padding: 0 22px;
+  border-radius: 12px; border: 2px solid transparent;
+  font: 700 18px/1 var(--font-body);
+  text-decoration: none; cursor: pointer;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn svg { width: 22px; height: 22px; flex: none; }
+
+.btn--wa    { background: var(--wa); color: #fff; }
+.btn--terra { background: var(--terra); color: #fff; }
+.btn--ghost { border-color: currentColor; color: #fff; }
+
+/* ---------- 6. Hero ---------- */
+.hero { background: var(--terra); color: #fff7f2; }
+.hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  min-height: min(88vh, 760px);
+}
+.hero__text {
+  padding: clamp(28px, 5vw, 64px) var(--pad-x);
+  display: flex; flex-direction: column; justify-content: center; gap: 18px;
+}
+.hero h1 { color: #fff; }
+.hero__sub { font-size: 19px; color: #ffe6dc; max-width: 40ch; margin: 0; }
+.hero__owner { font-size: 15px; color: #ffd9cc; margin: 0; }
+.hero .btn--ghost { color: #fff; border-color: #ffd9cc; }
+
+.tag {
+  align-self: flex-start;
+  background: var(--ipe); color: #2a1d05;
+  font-weight: 700; font-size: 15px;
+  padding: 4px 12px; border-radius: 999px;
+}
+
+.price { margin: 0; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.price b { font: 800 clamp(34px, 5vw, 46px)/1 var(--font-title); white-space: nowrap; }
+.price span { font-size: 17px; color: #ffd9cc; }
+
+.hero__photo { position: relative; min-height: 420px; }
+.hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero__photo figcaption {
+  position: absolute; left: 12px; bottom: 12px;
+  background: rgba(0, 0, 0, .55); color: #fff;
+  font-size: 13px; padding: 4px 10px; border-radius: 6px;
+}
+
+/* ---------- 7. Cartões (destaques e números) ---------- */
+.cards { display: grid; gap: var(--gap); }
+.cards--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 18px 0; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.card b     { display: block; font: 800 26px/1.1 var(--font-title); }
+.card span  { display: block; color: var(--mute); font-size: 15px; }
+.card small { display: block; color: var(--mute); font-size: 13px; margin-top: 6px; }
+.card--fact b { color: var(--terra-ink); }
+.card--stat b { font-size: 28px; }
+
+/* ---------- 8. Galeria ---------- */
+.gal {
+  display: flex; gap: var(--gap);
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  padding-bottom: 8px; scrollbar-width: thin;
+}
+.gal figure { flex: 0 0 min(78vw, 360px); scroll-snap-align: start; }
+.gal img {
+  display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover;
+  border-radius: 12px; background: var(--line);
+}
+.gal figcaption { font-size: 14px; color: var(--mute); margin-top: 6px; }
+
+.gal-nav { display: flex; gap: 8px; margin: 0 0 10px; }
+.gal-nav button {
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font-size: 20px; cursor: pointer;
+}
+
+/* ---------- 9. Tabelas ---------- */
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { padding: 11px 4px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.spec th { font-weight: 600; color: var(--mute); width: 44%; }
+thead th { font-weight: 600; color: var(--mute); }
+.table-scroll { overflow-x: auto; }
+.mine td:first-child { font-weight: 600; }
+
+.pill {
+  display: inline-block; font-size: 13px; font-weight: 700;
+  border-radius: 999px; padding: 1px 9px; white-space: nowrap;
+}
+.pill--ok   { background: light-dark(#dcefe1, #203a27); color: var(--verde); }
+.pill--prev { background: light-dark(#fdf0cf, #3a2f12); color: light-dark(#7a5a00, #f2c14e); }
+.pill--an   { background: light-dark(#ecebe8, #2c2824); color: var(--mute); }
+
+/* ---------- 10. Croqui ---------- */
+.croqui { background: var(--terra-soft); border-radius: 16px; padding: 14px; }
+.croqui svg { display: block; width: 100%; height: auto; font-family: var(--font-body); }
+.croqui .rua   { fill: #7d7a76; opacity: .35; }
+.croqui .lote  { fill: #2f5d3a; fill-opacity: .22; stroke: var(--terra-ink); stroke-width: 3; }
+.croqui .medida { fill: var(--terra-ink); font-size: 16px; font-weight: 700; }
+.croqui .rotulo { fill: currentColor; font-size: 15px; font-weight: 700; }
+.croqui .vizinho { fill: currentColor; font-size: 13px; opacity: .7; }
+.croqui .area  { fill: currentColor; font: 800 26px var(--font-title); }
+.croqui .sub   { fill: currentColor; font-size: 15px; opacity: .75; }
+
+/* ---------- 11. Localização ---------- */
+.map-img { display: block; width: 100%; border-radius: var(--radius); }
+.dist { list-style: none; padding: 0; margin: 0 0 16px; }
+.dist li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.dist b { white-space: nowrap; }
+
+/* ---------- 12. FAQ ---------- */
+details { border-bottom: 1px solid var(--line); padding: 4px 0; }
+summary { cursor: pointer; font-weight: 700; font-size: 18px; padding: 12px 0; min-height: 44px; }
+
+/* ---------- 13. Chamada final e rodapé ---------- */
+.final { background: var(--verde-fundo); color: #fff; }
+.final h2 { color: #fff; }
+.final p { color: #e6f2e9; }
+.final .btns { margin: 16px 0 14px; }
+.final .btn--ghost { border-color: #cfe5d5; }
+
+.site-footer { padding: 28px var(--pad-x); font-size: 14px; color: var(--mute); }
+.site-footer .wrap { display: grid; gap: 8px; }
+
+/* ---------- 14. Barra fixa de contato ---------- */
+.bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: var(--card); border-top: 1px solid var(--line);
+  padding: 10px max(4vw, 12px) calc(10px + env(safe-area-inset-bottom));
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, .08);
+}
+.bar__info { margin: 0; font-size: 15px; line-height: 1.25; }
+.bar__info b { font-family: var(--font-title); font-size: 18px; white-space: nowrap; }
+.bar .btn { min-height: 48px; font-size: 17px; padding: 0 18px; }
+
+/* ---------- 15. Responsivo ---------- */
+@media (max-width: 900px) {
+  .hero .wrap, .grid-2, .grid-2--wide-left { grid-template-columns: minmax(0, 1fr); }
+  .hero__photo { min-height: 56vh; order: -1; }
+  .cards--4, .cards--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  table { font-size: 15px; }
+  .hero__photo { min-height: 46vh; }
+  .cards--3 { grid-template-columns: minmax(0, 1fr); }
+  .bar__info span { display: none; }
+
+  /* Tabela de mineração vira lista de fichas no celular */
+  .stack thead { display: none; }
+  .stack tr { display: grid; padding-block: 10px; border-bottom: 1px solid var(--line); }
+  .stack td { display: flow-root; border: 0; padding: 3px 0 3px 7.5em; }
+  .stack td::before {
+    content: attr(data-label);
+    float: left; width: 7em; margin-left: -7.5em;
+    color: var(--mute); font-weight: 600; font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
